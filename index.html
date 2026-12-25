@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Ayatullah Daimaini — programmer dengan ketertarikan pada robotika."
+    />
+    <meta name="theme-color" content="#0d1117" />
+    <title>Ayatullah Daimaini — Programmer & Robotika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Kembali ke beranda">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>ayatullah<span class="brand-dot">.dev</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#certificates" class="nav-link">Sertifikat</a>
+        <a href="#projects" class="nav-link">Proyek</a>
+        <a href="#contact" class="nav-link">Kontak</a>
+      </nav>
+      <a class="header-cta" href="#contact"><span class="status-dot"></span> Mari terhubung</a>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> PORTOFOLIO PRIBADI · <span id="portfolio-year"></span></div>
+          <h1>Halo, saya<br /><span class="gradient-text">Ayatullah.</span></h1>
+          <p class="hero-role"><span class="role-prefix">—</span> Programmer <span class="role-divider">/</span> Penggemar Robotika</p>
+          <p class="hero-description">
+            Saya suka menulis kode, merakit ide, dan mengeksplorasi bagaimana
+            perangkat lunak dapat membuat robot bergerak dan bekerja lebih cerdas.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Lihat proyek <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#about">Tentang saya <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials">
+            <span class="social-label">TEMUKAN SAYA</span>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <span class="social-separator">·</span>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="workspace-scene" aria-label="Pratinjau workspace portofolio">
+          <div class="scene-glow"></div>
+          <div class="scene-window">
+            <div class="window-bar">
+              <div class="window-controls"><i></i><i></i><i></i></div>
+              <span class="window-title">ayatullah.dev <span>/</span> workspace</span>
+              <span class="window-menu">···</span>
+            </div>
+            <div class="workspace-body">
+              <div class="workspace-sidebar">
+                <span class="sidebar-icon selected">⌂</span>
+                <span class="sidebar-icon">◫</span>
+                <span class="sidebar-icon">⌘</span>
+                <span class="sidebar-icon">⚙</span>
+                <span class="sidebar-avatar">N</span>
+              </div>
+              <div class="workspace-content">
+                <div class="editor-tabs"><span class="tab-active"><i class="tab-dot"></i> intro.md</span><span>robotics.py</span><span class="tab-plus">+</span></div>
+                <div class="editor-pane">
+                  <div class="editor-gutter">01<br />02<br />03<br />04<br />05<br />06<br />07</div>
+                  <div class="editor-code" aria-label="Animasi mengetik kode">
+                    <span class="code-muted"># kode bertemu robotika 🤖</span>
+                    <span><b class="code-purple">class</b> <b class="code-blue">Programmer</b>:</span>
+                    <span>&nbsp;&nbsp;nama = <b class="code-green">"<span id="typed-name"></span><i class="typing-caret"></i>"</b></span>
+                    <span>&nbsp;&nbsp;minat = <b class="code-green">"robotika"</b></span>
+                    <span>&nbsp;&nbsp;mode = <b class="code-green">"terus bereksperimen"</b></span>
+                    <span>&nbsp;&nbsp;<b class="code-purple">def</b> <b class="code-blue">build</b>(ide):</span>
+                    <span class="code-muted code-last">&nbsp;&nbsp;&nbsp;&nbsp;return ide + " + kode"</span>
+                  </div>
+                </div>
+                <div class="workspace-status"><span><i></i> All systems go</span><span>UTF-8&nbsp; · &nbsp;main</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card profile-widget" data-arrange="profile">
+            <span class="widget-kicker">PROFILE.md</span>
+            <div class="profile-widget-body">
+              <div class="avatar-art">AD<span>✳</span></div>
+              <div><strong>Ayatullah Daimaini</strong><small>Programmer · Robotika</small></div>
+              <span class="online-indicator" title="Tersedia"></span>
+            </div>
+            <div class="profile-widget-footer"><span>⌖ Indonesia</span><span>✦ Open to work</span></div>
+          </div>
+          <div class="floating-card activity-widget" data-arrange="activity">
+            <div class="widget-heading"><span class="widget-icon">↗</span><span>Aktivitas</span><span class="live-pulse"></span></div>
+            <div class="activity-chart" aria-label="Grafik aktivitas ilustratif">
+              <i style="--bar: 35%"></i><i style="--bar: 57%"></i><i style="--bar: 43%"></i>
+              <i style="--bar: 75%"></i><i style="--bar: 51%"></i><i style="--bar: 91%"></i>
+              <i style="--bar: 65%"></i><i style="--bar: 100%"></i><i style="--bar: 72%"></i>
+              <i style="--bar: 84%"></i><i style="--bar: 61%"></i><i style="--bar: 95%"></i>
+            </div>
+            <div class="chart-caption"><span>Kode & robotika</span><span>+ eksplorasi</span></div>
+          </div>
+          <div class="floating-card stack-widget" data-arrange="stack">
+            <span class="widget-kicker">YANG SAYA JELAJAHI</span>
+            <div class="stack-tags"><span>⌘ Python</span><span>◉ Arduino</span><span>✳ Robotika</span></div>
+          </div>
+          <div class="sim-cursor" data-cursor="1" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M2 1.5v17l4.6-4.4 3.2 7 3-1.4-3.3-6.7 6.2-.3L2 1.5z" fill="#fff" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="cursor-label">cursor 01</span></div>
+          <div class="sim-cursor" data-cursor="2" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M2 1.5v17l4.6-4.4 3.2 7 3-1.4-3.3-6.7 6.2-.3L2 1.5z" fill="#d0baff" stroke="#171329" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="cursor-label">cursor 02</span></div>
+          <div class="sim-cursor" data-cursor="3" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M2 1.5v17l4.6-4.4 3.2 7 3-1.4-3.3-6.7 6.2-.3L2 1.5z" fill="#9ac8ff" stroke="#142235" stroke-width="1.4" stroke-linejoin="round"/></svg><span class="cursor-label">cursor 03</span></div>
+          <div class="sim-cursor typing-cursor" data-cursor="4" aria-hidden="true"><svg viewBox="0 0 18 24"><path d="M9 2v20M4 2h10M4 22h10" fill="none" stroke="#f1c987" stroke-width="2" stroke-linecap="round"/></svg><span class="cursor-label">typing</span></div>
+          <div class="sim-cursor typing-cursor" data-cursor="5" aria-hidden="true"><svg viewBox="0 0 18 24"><path d="M9 2v20M4 2h10M4 22h10" fill="none" stroke="#9fe2c2" stroke-width="2" stroke-linecap="round"/></svg><span class="cursor-label">writing</span></div>
+          <div class="scene-caption"><span class="caption-dot"></span> merakit ide dengan kode</div>
+        </div>
+        <a class="scroll-cue" href="#about"><span class="scroll-line"></span> GULIR UNTUK MENJELAJAH</a>
+      </section>
+
+      <section class="about section-shell section-block" id="about">
+        <div class="section-heading">
+          <div><span class="section-index">01 / TENTANG SAYA</span><h2>Dari kode ke <span class="gradient-text">robot.</span></h2></div>
+          <span class="heading-note">Kenali Ayatullah Daimaini ↓</span>
+        </div>
+        <div class="about-grid">
+          <div class="about-intro">
+            <p class="about-lead">Saya Ayatullah Daimaini, programmer yang tertarik pada <em>robotika.</em></p>
+            <p>Saya senang mengeksplorasi cara kode dapat memberi kehidupan pada perangkat: membaca sensor, mengendalikan gerak, dan mengubah rangkaian ide menjadi sesuatu yang bisa berinteraksi dengan dunia nyata.</p>
+            <p>Bagi saya, bagian paling seru adalah prosesnya—mencoba, menemukan apa yang belum bekerja, lalu menyempurnakannya sedikit demi sedikit.</p>
+            <a class="text-link" href="#projects">Lihat ide yang sedang saya bangun <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-details">
+            <div class="detail-card"><span class="detail-number">01</span><div><strong>Pemrograman</strong><p>Menyusun logika dan menulis kode untuk mengubah ide menjadi program yang berjalan.</p></div><span class="detail-symbol">⌘</span></div>
+            <div class="detail-card"><span class="detail-number">02</span><div><strong>Robotika</strong><p>Mengeksplorasi hubungan antara sensor, mikrokontroler, aktuator, dan perangkat lunak.</p></div><span class="detail-symbol">⚙</span></div>
+            <div class="detail-card"><span class="detail-number">03</span><div><strong>Belajar lewat eksperimen</strong><p>Mengembangkan kemampuan dengan mencoba, menguji, dan memperbaiki setiap iterasi.</p></div><span class="detail-symbol">↗</span></div>
+          </div>
+        </div>
+        <div class="skills-strip"><span class="skills-label">AREA YANG SAYA MINATI</span><div class="skill-list"><span>Pemrograman</span><span>Robotika</span><span>Mikrokontroler</span><span>Sensor & aktuator</span><span>Otomasi</span></div></div>
+      </section>
+
+      <section class="certificates section-shell section-block" id="certificates">
+        <div class="section-heading">
+          <div><span class="section-index">02 / SERTIFIKAT</span><h2>Belajar, lalu <span class="gradient-text">mencoba.</span></h2></div>
+          <span class="heading-note">Ruang untuk pencapaianmu ↗</span>
+        </div>
+        <div class="certificate-grid">
+          <article class="certificate-card">
+            <div class="certificate-top"><span class="certificate-icon">⌘</span><span class="certificate-year">ISI TAHUN</span></div>
+            <div class="certificate-line"></div>
+            <span class="certificate-category">CONTOH TOPIK · PEMROGRAMAN</span>
+            <h3>Nama Sertifikat Pemrograman</h3>
+            <p>Nama kursus / penyelenggara</p>
+            <a href="#contact" class="certificate-link" aria-label="Tautan sertifikat pemrograman">↗</a>
+          </article>
+          <article class="certificate-card">
+            <div class="certificate-top"><span class="certificate-icon icon-violet">◈</span><span class="certificate-year">ISI TAHUN</span></div>
+            <div class="certificate-line"></div>
+            <span class="certificate-category">CONTOH TOPIK · MIKROKONTROLER</span>
+            <h3>Nama Sertifikat Arduino</h3>
+            <p>Nama kursus / penyelenggara</p>
+            <a href="#contact" class="certificate-link" aria-label="Tautan sertifikat Arduino">↗</a>
+          </article>
+          <article class="certificate-card">
+            <div class="certificate-top"><span class="certificate-icon icon-green">⚙</span><span class="certificate-year">ISI TAHUN</span></div>
+            <div class="certificate-line"></div>
+            <span class="certificate-category">CONTOH TOPIK · ROBOTIKA</span>
+            <h3>Nama Sertifikat Robotika</h3>
+            <p>Nama kursus / penyelenggara</p>
+            <a href="#contact" class="certificate-link" aria-label="Tautan sertifikat robotika">↗</a>
+          </article>
+        </div>
+        <p class="editable-note"><span>✳</span> Kartu ini contoh format—isi hanya dengan sertifikat yang benar-benar kamu miliki.</p>
+      </section>
+
+      <section class="projects section-shell section-block" id="projects">
+        <div class="section-heading">
+          <div><span class="section-index">03 / PROYEK</span><h2>Ide yang bergerak <span class="gradient-text">nyata.</span></h2></div>
+          <a class="all-projects-link" href="https://github.com/" target="_blank" rel="noreferrer">Lihat GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-art art-dashboard"><div class="art-top"><span>◉ robot telemetry</span><span>● LIVE</span></div><div class="art-dash-body"><div class="art-side"><i></i><i></i><i></i><i></i></div><div class="art-main"><div class="art-stat-row"><i></i><i></i><i></i></div><div class="art-graph"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div><div class="art-badge">01</div></div>
+            <div class="project-info"><div class="project-meta"><span>CONTOH PROYEK · ROBOTIKA</span><span>01</span></div><h3>Robot Line Follower</h3><p>Konsep robot yang membaca garis melalui sensor lalu menyesuaikan arah geraknya secara otomatis.</p><div class="project-bottom"><div class="project-tags"><span>Arduino</span><span>Sensor IR</span></div><a href="#contact" aria-label="Tanyakan tentang Robot Line Follower">↗</a></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-arm"><div class="robot-arm-art"><span class="arm-base"></span><span class="arm-joint joint-one"></span><span class="arm-segment segment-one"></span><span class="arm-joint joint-two"></span><span class="arm-segment segment-two"></span><span class="arm-joint joint-three"></span><span class="arm-gripper"></span><span class="arm-label">SERVO ARM · 03 AXIS</span></div><div class="art-badge">02</div></div>
+            <div class="project-info"><div class="project-meta"><span>CONTOH PROYEK · MEKANIKA</span><span>02</span></div><h3>Lengan Robot Mini</h3><p>Konsep lengan robot berbasis servo untuk memahami gerak, sudut, dan kendali sederhana.</p><div class="project-bottom"><div class="project-tags"><span>Servo</span><span>Mikrokontroler</span></div><a href="#contact" aria-label="Tanyakan tentang Lengan Robot Mini">↗</a></div></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art art-mobile"><div class="phone-frame"><div class="phone-notch"></div><div class="phone-content"><span class="phone-greet">SENSOR NODE · ONLINE</span><b>Ruang<br /><em>terpantau.</em></b><span class="phone-sun">⌁</span><div class="phone-habit"><i>°</i> Suhu <b>24.8°C</b></div><div class="phone-habit"><i>◌</i> Kelembapan <b>62%</b></div><div class="phone-add">Sensor IoT tersambung</div></div></div><div class="art-badge">03</div></div>
+            <div class="project-info"><div class="project-meta"><span>CONTOH PROYEK · IOT</span><span>03</span></div><h3>Monitoring Sensor IoT</h3><p>Ide pemantauan suhu dan kelembapan secara langsung dari sensor ke sebuah dashboard.</p><div class="project-bottom"><div class="project-tags"><span>IoT</span><span>Sensor</span></div><a href="#contact" aria-label="Tanyakan tentang Monitoring Sensor IoT">↗</a></div></div>
+          </article>
+        </div>
+        <p class="editable-note"><span>✳</span> Ide proyek di atas adalah contoh—ganti dengan karya yang benar-benar pernah kamu buat.</p>
+      </section>
+
+      <section class="contact section-shell section-block" id="contact">
+        <div class="contact-panel">
+          <div class="contact-orb orb-one"></div><div class="contact-orb orb-two"></div>
+          <div class="contact-content">
+            <span class="section-index">04 / KONTAK</span>
+            <h2>Rakit ide.<br /><span class="gradient-text">Gerakkan masa depan.</span></h2>
+            <p>Ingin ngobrol soal pemrograman, robotika, atau punya ide yang ingin dibangun bersama? Saya senang mendengarnya.</p>
+            <a class="button button-primary contact-button" href="#contact-links">Temukan saya <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="contact-aside" id="contact-links">
+            <span class="contact-aside-label">TAMBAHKAN TAUTAN AKUNMU</span>
+            <a href="https://github.com/" target="_blank" rel="noreferrer"><span>GitHub</span><span>↗</span></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>LinkedIn</span><span>↗</span></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><span>Instagram</span><span>↗</span></a>
+            <div class="contact-status"><span class="status-dot"></span> Terbuka untuk peluang baru</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>ayatullah<span class="brand-dot">.dev</span></span></a>
+      <span>Dibuat dengan rasa ingin tahu <span class="footer-heart">♥</span> · © <span id="year"></span> Ayatullah Daimaini</span>
+      <a class="back-top" href="#home">KEMBALI KE ATAS ↑</a>
+    </footer>
+  </body>
+</html>
